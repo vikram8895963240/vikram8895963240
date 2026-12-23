@@ -1,5 +1,3 @@
-## Hi there 👋
-Assistant Professor  |   Freelancer
 
 <!--
 **vikram8895963240/vikram8895963240** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -17,7 +15,7 @@ Here are some ideas to get you started:
 -->
 
 <h1 align="center">👋 Hi, I'm Vikramaditya Tarai</h1>
-<h3 align="center">🚀 | </h3>
+<h3 align="center">🚀 Assistant Professor | Freelancer </h3>
 
 ---
 
